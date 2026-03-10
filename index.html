@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vinicius da Silva Rinaldi | Engenharia de Software & IA</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="backdrop-grid"></div>
+
+  <header class="header">
+    <nav class="nav">
+      <a href="#hero" class="nav-logo">Vinicius da Silva Rinaldi</a>
+      <ul class="nav-links">
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#projetos">Projetos</a></li>
+        <li><a href="#habilidades">Habilidades</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+      <button class="nav-toggle" aria-label="Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="hero" class="hero">
+      <div class="hero-content">
+        <div class="hero-avatar-wrap">
+          <img src="me.jpg" alt="Vinícius Rinaldi - SrRaposo" class="hero-avatar" width="200" height="200">
+        </div>
+        <h1 class="hero-title">Vinicius da Silva Rinaldi</h1>
+        <p class="hero-subtitle">Engenharia de Software, Automação e Inteligência Artificial</p>
+        <div class="hero-buttons">
+          <a href="#projetos" class="btn btn-primary">Ver Projetos</a>
+          <button type="button" class="btn btn-secondary" data-cv-trigger>Visualizar CV</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="sobre" class="sobre">
+      <div class="container">
+        <h2 class="section-title">Sobre Mim</h2>
+        <div class="sobre-card">
+          <p class="sobre-text">
+            Desenvolvedor com sólida capacidade analítica e raciocínio lógico avançado, reconhecido como <strong>Medalhista de Ouro na OMASP (Matemática) e na OLISP (Linguagem)</strong>. Experiência prática em automação de processos, integração de APIs REST e Web Scraping para otimização de fluxos administrativos e financeiros. Graduando em <strong>Engenharia de Software</strong> (Universidade Cruzeiro do Sul), domino Python, JavaScript e Node.js, com histórico de projetos escaláveis como plataformas de hospedagem e sistemas de gestão em nuvem. Idiomas: Português (nativo) e Inglês (intermediário).
+          </p>
+          <div class="sobre-conquistas">
+            <button type="button" class="conquista" data-pdf-trigger data-pdf="OMASP.pdf" title="Ver certificado OMASP">
+              <i class="fas fa-medal"></i>
+              2024 — Medalha de Ouro OMASP
+            </button>
+            <button type="button" class="conquista" data-pdf-trigger data-pdf="olisp.pdf" title="Ver certificado OLISP">
+              <i class="fas fa-medal"></i>
+              2025 — Medalha de Ouro OLISP
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projetos" class="projetos">
+      <div class="container">
+        <h2 class="section-title">Projetos</h2>
+        <div class="projetos-grid">
+          <article class="projeto-card">
+            <div class="projeto-icon"><i class="fas fa-robot"></i></div>
+            <h3 class="projeto-titulo">Bot-IA Minecraft</h3>
+            <p class="projeto-desc">Sistema em Node.js (Mineflayer) controlado por GPT-5 nano com painel web via Socket.io.</p>
+            <a href="https://github.com/SrRaposoOfc/Minecraft-Bot" class="projeto-github" target="_blank" rel="noopener noreferrer" title="Ver no GitHub"><i class="fab fa-github"></i> Ver repositório</a>
+          </article>
+          <article class="projeto-card">
+            <div class="projeto-icon"><i class="fas fa-shield-alt"></i></div>
+            <h3 class="projeto-titulo">hCaptcha Solver V2</h3>
+            <p class="projeto-desc">Automação de acessibilidade usando IA para bypass de verificação no Discord.</p>
+            <button type="button" class="projeto-github" data-video-trigger data-video="discord.mp4" title="Ver vídeo"><i class="fas fa-play"></i> Ver vídeo</button>
+          </article>
+          <article class="projeto-card">
+            <div class="projeto-icon"><i class="fas fa-coins"></i></div>
+            <h3 class="projeto-titulo">DisBlox Suite</h3>
+            <p class="projeto-desc">Automação financeira e de vendas para o ecossistema Roblox via API.</p>
+            <a href="https://discord.gg/disblox" class="projeto-github" target="_blank" rel="noopener noreferrer" title="Discord DisBlox"><i class="fab fa-discord"></i> discord.gg/disblox</a>
+          </article>
+          <article class="projeto-card">
+            <div class="projeto-icon"><i class="fas fa-eye"></i></div>
+            <h3 class="projeto-titulo">CAPTCHA Vision</h3>
+            <p class="projeto-desc">Modelo de visão computacional treinado com YOLO e PyTorch.</p>
+          </article>
+          <article class="projeto-card">
+            <div class="projeto-icon"><i class="fab fa-whatsapp"></i></div>
+            <h3 class="projeto-titulo">Layla Bot</h3>
+            <p class="projeto-desc">Automação de atendimento via WhatsApp (Baileys).</p>
+          </article>
+          <article class="projeto-card">
+            <div class="projeto-icon"><i class="fas fa-server"></i></div>
+            <h3 class="projeto-titulo">FoxHosting</h3>
+            <p class="projeto-desc">Plataforma de hospedagem própria.</p>
+          </article>
+          <article class="projeto-card">
+            <div class="projeto-icon"><i class="fab fa-discord"></i></div>
+            <h3 class="projeto-titulo">Bot Discord (IA/OCR)</h3>
+            <p class="projeto-desc">Extração de texto e respostas automatizadas com Gemini.</p>
+          </article>
+          <article class="projeto-card">
+            <div class="projeto-icon"><i class="fas fa-mobile-alt"></i></div>
+            <h3 class="projeto-titulo">Piscinão App</h3>
+            <p class="projeto-desc">Backend em Node.js, TypeScript e MongoDB.</p>
+            <div class="projeto-links">
+              <a href="https://github.com/SrRaposoOfc/Piscinou" class="projeto-github" target="_blank" rel="noopener noreferrer" title="Site (GitHub)"><i class="fab fa-github"></i> Site</a>
+              <a href="https://github.com/SrRaposoOfc/admpiscinou" class="projeto-github" target="_blank" rel="noopener noreferrer" title="Painel adm (GitHub)"><i class="fab fa-github"></i> Painel adm</a>
+            </div>
+          </article>
+          <article class="projeto-card">
+            <div class="projeto-icon"><i class="fas fa-cube"></i></div>
+            <h3 class="projeto-titulo">SquareBot-V2</h3>
+            <p class="projeto-desc">Gestão via API/SDK (open-source).</p>
+            <a href="https://github.com/SrRaposoOfc/SquareBot-V2" class="projeto-github" target="_blank" rel="noopener noreferrer" title="Ver no GitHub"><i class="fab fa-github"></i> Ver repositório</a>
+          </article>
+          <article class="projeto-card">
+            <div class="projeto-icon"><i class="fas fa-envelope"></i></div>
+            <h3 class="projeto-titulo">TempMail</h3>
+            <p class="projeto-desc">Gerador de e-mails temporários via API.</p>
+          </article>
+          <article class="projeto-card">
+            <div class="projeto-icon"><i class="fas fa-gamepad"></i></div>
+            <h3 class="projeto-titulo">Jogo RNG (Roblox)</h3>
+            <p class="projeto-desc">Desenvolvimento de interface em Lua.</p>
+          </article>
+          <article class="projeto-card">
+            <div class="projeto-icon"><i class="fas fa-robot"></i></div>
+            <h3 class="projeto-titulo">Automações Web Scraping</h3>
+            <p class="projeto-desc">CMSP/Open English com 100% de acerto.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="habilidades" class="habilidades">
+      <div class="container">
+        <h2 class="section-title">Habilidades</h2>
+        <div class="habilidades-badges">
+          <span class="badge"><i class="fab fa-python"></i> Python</span>
+          <span class="badge"><i class="fab fa-node-js"></i> Node.js</span>
+          <span class="badge"><i class="fab fa-js-square"></i> JavaScript</span>
+          <span class="badge"><i class="fas fa-code"></i> Lua</span>
+          <span class="badge"><i class="fab fa-html5"></i> HTML</span>
+          <span class="badge"><i class="fab fa-css3-alt"></i> CSS</span>
+          <span class="badge"><i class="fas fa-theater-masks"></i> Playwright</span>
+          <span class="badge"><i class="fas fa-database"></i> SQL</span>
+          <span class="badge"><i class="fas fa-brain"></i> IA</span>
+          <span class="badge"><i class="fas fa-plug"></i> APIs REST</span>
+          <span class="badge"><i class="fas fa-spider"></i> Web Scraping</span>
+          <span class="badge"><i class="fab fa-git-alt"></i> Git</span>
+          <span class="badge"><i class="fab fa-linux"></i> Linux</span>
+          <span class="badge"><i class="fas fa-cube"></i> Blender</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="contato" class="contato">
+      <div class="container">
+        <h2 class="section-title">Contato</h2>
+        <div class="contato-card">
+          <a href="mailto:viniciusrinaldi249@gmail.com" class="contato-item">
+            <i class="fas fa-envelope"></i>
+            <span>viniciusrinaldi249@gmail.com</span>
+          </a>
+          <a href="https://wa.me/5511914874938" class="contato-item" target="_blank" rel="noopener noreferrer">
+            <i class="fab fa-whatsapp"></i>
+            <span>(11) 91487-4938</span>
+          </a>
+          <a href="https://www.linkedin.com/in/vinicius-rinaldi-1806392a7" class="contato-item" target="_blank" rel="noopener noreferrer">
+            <i class="fab fa-linkedin"></i>
+            <span>LinkedIn</span>
+          </a>
+          <a href="https://github.com/SrRaposoOfc" class="contato-item" target="_blank" rel="noopener noreferrer">
+            <i class="fab fa-github"></i>
+            <span>GitHub / SrRaposoOfc</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="footer-text">Vinícius Rinaldi — SrRaposo · Engenharia de Software & IA</p>
+  </footer>
+
+  <div id="modal-cv" class="modal" aria-hidden="true">
+    <div class="modal-backdrop" data-modal-close></div>
+    <div class="modal-box">
+      <button type="button" class="modal-close" data-modal-close aria-label="Fechar">
+        <i class="fas fa-times"></i>
+      </button>
+      <div class="modal-content">
+        <iframe id="cv-iframe" src="" title="Currículo SrRaposo" class="modal-iframe"></iframe>
+      </div>
+    </div>
+  </div>
+
+  <div id="modal-video" class="modal" aria-hidden="true">
+    <div class="modal-backdrop" data-video-close></div>
+    <div class="modal-box modal-box-video">
+      <button type="button" class="modal-close" data-video-close aria-label="Fechar">
+        <i class="fas fa-times"></i>
+      </button>
+      <div class="modal-content modal-content-video">
+        <video id="modal-video-player" controls muted playsinline></video>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
